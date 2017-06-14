@@ -1,5 +1,7 @@
 Welcome to the Spring-Boot-Jetty-Starter wiki!
 
-![](https://kristian-lange.github.io/Spring-Boot-Jetty-Starter/test.png)
+Image stored within the git repository of the wiki:
+![example](images/diff-example.png)
 
-![example](https://github.com/kristian-lange/Spring-Boot-Jetty-Starter/raw/master/docs/test.png)
+Image from the main project (like an external image):
+![example](https://github.com/kristian-lange/Spring-Boot-Jetty-Starter/raw/master/docs/diff-example.png)
