@@ -1,3 +1,3 @@
 this is a second page
 
-  [[images/Russell Crawl.pdf]]
+  [Russell Crawl](images/Russell Crawl.pdf)
