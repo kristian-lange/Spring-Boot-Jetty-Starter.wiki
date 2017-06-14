@@ -1,4 +1,4 @@
-Here is an example:
+Taken from https://github.com/jgraph/draw.io/wiki/Embed-Diagrams:
 
 [[images/schema.png]]
 
