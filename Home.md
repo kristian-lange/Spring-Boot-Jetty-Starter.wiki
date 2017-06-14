@@ -2,7 +2,7 @@ Welcome to the Spring-Boot-Jetty-Starter wiki!
 
 Image stored within the git repository of the wiki:
 
-![example](images/diff-example.png)
+![[images/diff-example.png]]
 
 Image from the main project (like an external image):
 
