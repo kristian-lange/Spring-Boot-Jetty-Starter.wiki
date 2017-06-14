@@ -4,6 +4,6 @@ Welcome to the Spring-Boot-Jetty-Starter wiki!
 
   [[images/diff-example.png]]
 
-* Image from the main project (like an external image):
+* Image from the main project (handled like an external image):
 
   ![example](https://github.com/kristian-lange/Spring-Boot-Jetty-Starter/raw/master/docs/diff-example.png)
