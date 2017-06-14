@@ -1,6 +1,6 @@
 Taken from https://github.com/jgraph/draw.io/wiki/Embed-Diagrams:
 
-[[images/schema.png]]
+[[images/diff-example.png]]
 
 The absolute URL of this image is https://raw.githubusercontent.com/wiki/kristian-lange/Spring-Boot-Jetty-Starter/images/schema.png.
 
