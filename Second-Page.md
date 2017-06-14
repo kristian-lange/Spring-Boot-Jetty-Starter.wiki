@@ -1,3 +1,3 @@
 this is a second page
 
-this is [Russell Crawl](http://www.pdf995.com/samples/pdf.pdf)
+this is a [link to a PDF](http://www.pdf995.com/samples/pdf.pdf)
